@@ -1,0 +1,31 @@
+{% extends 'base.html' %}
+
+{% block titre %}
+    <h2>Page index</h2>
+{% endblock %}
+
+{% block contenu %}
+    <div class="container"> 
+        <div class="card">
+        </div>
+        <div class="card">Bloc 2</div>
+        <div class="card">Bloc 3</div>
+    </div>
+
+    <div class="section">
+        <table id="exemple" class="display" border="2">
+            <tr>
+                <th>NOM</th>
+                <th>Prenom</th>
+            </tr>
+            {% for p in ma_liste %}
+                <tr>
+                    <td>{{p.nom}}</td>
+                    <td>{{p.prenom}}</td>
+                </tr>
+            {% endfor %}
+        </table>
+    </div>
+{% endblock %}
+
+
